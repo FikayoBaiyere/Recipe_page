@@ -9,7 +9,7 @@
 
 body {
   font-family: 'Georgia', serif;
-  background: #fff;
+  background: hsl(30, 54%, 90%);
   color: #5a4a42;
   line-height: 1.6;
 }
@@ -88,7 +88,7 @@ h2 {
   font-size: 24px;
   color: #854632;
   margin-bottom: 16px;
-  font-weight: 400;
+  font-weight: 600;
 }
 
 /* Ingredients List */
